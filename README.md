@@ -28,17 +28,4 @@ Siga estos pasos para reproducir el preprocesamiento, el entrenamiento y la eval
      - Los gráficos comparativos de *Loss* y *Accuracy*.
      - El cuadro resumen final con las métricas (*Accuracy, Precision, Recall, F1-Score*).
 
-## Autor
-* **Ignacio** ```
 
-***
-
-### 💡 Un tip extra para GitHub:
-Recuerda que la rúbrica también evalúa el trabajo continuo. Menciona que debes **"Usar mensajes descriptivos en commits para facilitar la revisión"**[cite: 131]. 
-
-En lugar de subir todo de golpe al final con un mensaje que diga *"Subiendo archivos"*, intenta subir tu cuaderno un par de veces a medida que avanzas, usando mensajes como:
-* *"Initial commit: Carga y preprocesamiento de datos IMDB"*
-* *"Add: Arquitectura base del MLP y funciones de activación"*
-* *"Update: Integración de Dropout y gráficos comparativos"*
-
-Con esto y tu Colab listo, ¡tienes el 30% del encargo asegurado! ¿Quieres que revisemos cómo enfocar los 10 minutos de la defensa oral?
